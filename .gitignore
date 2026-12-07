@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+
+.env
+*.key
+*.pem
+
+logs/*
+!logs/.gitkeep
+
+reports/*
+!reports/.gitkeep
+
+.DS_Store
